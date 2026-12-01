@@ -95,6 +95,17 @@ footer>span{margin-right:auto}#dln{color:var(--arang)}
 .pipfacts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;width:min(900px,100%)}
 .pipfacts li{font-size:13px;color:var(--mut);opacity:var(--fo,0);transform:translateY(calc((1 - var(--fo,0)) * 16px))}.pipfacts b{display:block;color:var(--arang);font-size:15px}
 @media(max-width:760px){.pipfacts{grid-template-columns:repeat(2,1fr)}.desk{max-height:none}}
+.styles{text-align:center;padding:4vh 16px 18vh}
+.styles h2{font-size:clamp(34px,5.5vw,60px);letter-spacing:-2px;margin:0 0 12px;line-height:1.05}.styles>p{color:var(--mut);margin:0 auto;max-width:560px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:900px;margin:48px auto 0}
+.sty{background:#fff;border-radius:28px;padding:18px 18px 26px;text-align:left}
+.sty b{display:block;font-size:20px;margin:18px 6px 2px}.sty span{color:var(--mut);font-size:14px;margin:0 6px}
+.mini-desk{position:relative;aspect-ratio:16/8;border-radius:16px;background:linear-gradient(160deg,#cfc8be,#e7e1d8 60%,#d9d2c8);overflow:hidden}
+.cl{position:absolute;left:50%;top:0;transform:translateX(-50%);width:38%;height:17%;background:#000;border-radius:0 0 16px 16px}
+.ear{position:absolute;top:0;width:12px;height:12px;background:radial-gradient(circle at 0 100%,transparent 11.5px,#000 12px)}
+.ear.l{left:-12px;background:radial-gradient(circle at 0 100%,transparent 11.5px,#000 12px)}.ear.r{right:-12px;background:radial-gradient(circle at 100% 100%,transparent 11.5px,#000 12px)}
+.fl{position:absolute;left:50%;top:7%;transform:translateX(-50%);width:34%;height:15%;background:#000;border-radius:99px;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+@media(max-width:600px){.two{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="mb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA6CB"/><stop offset="1" stop-color="#FF85B8"/></linearGradient>
@@ -134,6 +145,16 @@ footer>span{margin-right:auto}#dln{color:var(--arang)}
     <div class="rv d1"><b data-to="0" data-fmt="%">0%</b><span>CPU when idle</span><em>No timers, no polling. It wakes only when something happens.</em></div>
     <div class="rv d2"><b data-to="12" data-fmt=" MB">12 MB</b><span>memory</span><em>Small enough to leave running all day.</em></div>
     <div class="rv d3"><b data-to="2.3" data-fmt=" MB">2.3 MB</b><span>download</span><em>One small exe. No runtime to install.</em></div>
+  </div>
+</section>
+
+<section class="styles" id="styles">
+  <small class="eyebrow rv">Two styles</small>
+  <h2 class="rv">Notch or island. Your pick.</h2>
+  <p class="rv d1">Keep it joined to the top edge like a classic notch, or let it float as an island. Both are free, switch any time in Settings.</p>
+  <div class="two">
+    <div class="sty rv d1"><div class="mini-desk"><div class="cl"><i class="ear l"></i><i class="ear r"></i></div></div><b>Classic</b><span>Joined to the top edge</span></div>
+    <div class="sty rv d2"><div class="mini-desk"><div class="fl"></div></div><b>Floating island</b><span>Floats just below the top edge</span></div>
   </div>
 </section>
 
